@@ -1,0 +1,16 @@
+{
+  "name": "TRICORE Real Estate POS",
+  "short_name": "TRICORE POS",
+  "start_url": "./dashboard.php",
+  "display": "standalone",
+  "background_color": "#F5F6F8",
+  "theme_color": "#002147",
+  "icons": [
+    {
+      "src": "./assets/img/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

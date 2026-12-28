@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+storage/logs/*
+storage/backups/*
+public/uploads/*
+realestate-hostinger.zip
+*.zip
+Thumbs.db
+.DS_Store

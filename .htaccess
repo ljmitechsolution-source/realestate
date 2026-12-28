@@ -1,0 +1,8 @@
+Options -Indexes
+RewriteEngine On
+
+RewriteRule ^$ public/index.php [L]
+RewriteRule ^login/?$ public/login.php [L]
+RewriteRule ^logout/?$ public/logout.php [L]
+RewriteRule ^dashboard/?$ public/dashboard.php [L]
+
