@@ -115,4 +115,4 @@ The manifest and service worker provide installability and an offline applicatio
 
 ## Development phases
 
-Phase 1 is complete. Subsequent phases will add property, customer, sales, leasing, financial, accounting, reporting, synchronization, and packaging functionality.
+Phases 1–7 establish the core modules, financial workflows, reports, PWA shell, and deployment guidance. Review `TESTING.md` and `HOSTINGER_DEPLOYMENT.md` before production use.
